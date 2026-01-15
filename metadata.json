@@ -1,0 +1,8 @@
+{
+  "name": "CTAIT - Comment C'était ?",
+  "description": "Plateforme d'avis constructifs pour les restaurants au Gabon, utilisant l'IA pour transformer les retours d'expérience en opportunités d'amélioration.",
+  "requestFramePermissions": [
+    "geolocation",
+    "camera"
+  ]
+}
